@@ -1,0 +1,87 @@
+.header-container {
+  display: grid;
+  grid-template-columns: 1fr 1fr 1fr;
+  justify-content: center;
+  margin-right: 1rem;
+  margin-top: 1rem;
+}
+
+.header-logo-section {
+  display: grid;
+  grid-template-columns: 0.08fr 0.08fr 1fr;
+  justify-content: start;
+  align-items: center;
+  margin-left: 0.8rem;
+}
+
+.header-searchbar {
+  display: grid;
+  grid-template-columns: 0.8fr 4%;
+  justify-items: center;
+  align-items: center;
+}
+
+#Header-Logo {
+  width: 32px;
+}
+
+#Header-Logo:hover {
+  cursor: pointer;
+}
+
+#Header-Name-Logo:hover {
+  cursor: pointer;
+}
+
+#Header-Menu-Logo:hover {
+  cursor: pointer;
+}
+
+#Header-Name-Logo {
+  font-size: 1.5rem;
+  margin: 0px;
+}
+
+#Header-Searchbar-Input {
+  width: 96%;
+  height: 60%;
+  border: 1px solid #ccc;
+  border-top-left-radius: 20px;
+  border-bottom-left-radius: 20px;
+  border-top-right-radius: 0px;
+  border-bottom-right-radius: 0px;
+  padding: 0.5rem;
+  border-right: none;
+}
+
+.Search-Btn {
+  background-color: transparent;
+  border-left: none;
+  border: 1px solid #ccc;
+  border-top-right-radius: 20px;
+  border-bottom-right-radius: 20px;
+  padding: 0.3rem;
+}
+
+.Search-Btn:hover {
+  cursor: pointer;
+}
+
+.header-Tools-Logo {
+  width: 32px;
+}
+
+.header-Tools-Logo:hover {
+  cursor: pointer;
+}
+
+.header-Tools {
+  display: grid;
+  grid-template-columns: repeat(2, 0.12fr) 0.06fr;
+  justify-content: flex-end;
+  align-items: center;
+}
+
+#Header-Profile-Logo {
+  border-radius: 50%;
+}
