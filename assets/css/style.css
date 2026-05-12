@@ -85,3 +85,32 @@
 #Header-Profile-Logo {
   border-radius: 50%;
 }
+
+.sidebar-container {
+  width: 240px;
+  display: grid;
+  grid-template-columns: 1fr;
+  justify-items: center;
+  align-items: center;
+  padding-left: 25px;
+}
+
+.row-sidebar-container {
+  display: grid;
+  grid-template-columns: 0.2fr 1fr;
+  justify-items: start;
+  align-items: center;
+  width: 100%;
+  font-size: 18px;
+}
+
+.row-sidebar-container > p {
+  margin: 10px;
+
+  cursor: pointer;
+}
+
+.row-sidebar-container > img {
+  width: 28px;
+  cursor: pointer;
+}
